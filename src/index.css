@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-surface-dim: #dbdad6;
+  --color-surface-variant: #e3dec9;
+  --color-tertiary-fixed-dim: #b8c79c;
+  --color-outline-variant: #e2ded8;
+  --color-on-primary-container: #7fd24e;
+  --color-tertiary-fixed: #94e134;
+  --color-primary-fixed-dim: #fbdcce;
+  --color-surface-container-low: #f7f5ef;
+  --color-tertiary-container: #1b2111;
+  --color-on-tertiary: #141312;
+  --color-on-primary-fixed-variant: #301712;
+  --color-on-tertiary-fixed: #1b2111;
+  --color-surface-tint: #7fd24e;
+  --color-on-tertiary-fixed-variant: #28301a;
+  --color-on-surface: #141312;
+  --color-inverse-on-surface: #faf8f5;
+  --color-error: #ba1a1a;
+  --color-secondary: #7fd24e;
+  --color-surface-container: #f2efe8;
+  --color-on-secondary-container: #7fd24e;
+  --color-outline: #141312;
+  --color-inverse-surface: #141312;
+  --color-secondary-fixed-dim: #a1e27a;
+  --color-primary-fixed: #ffdcbd;
+  --color-on-surface-variant: #5c5552;
+  --color-on-secondary-fixed-variant: #7fd24e;
+  --color-surface-container-highest: #eae6db;
+  --color-secondary-fixed: #c6f2a6;
+  --color-primary-container: #7fd24e;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-primary-fixed: #141312;
+  --color-on-primary: #ffffff;
+  --color-on-error: #ffffff;
+  --color-inverse-primary: #a1e27a;
+  --color-surface-container-high: #eae6db;
+  --color-on-error-container: #93000a;
+  --color-secondary-container: #eef9e7;
+  --color-on-secondary: #ffffff;
+  --color-on-tertiary-container: #94e134;
+  --color-primary: #141312;
+  --color-background: #faf8f5;
+  --color-error-container: #ffdad6;
+  --color-on-background: #141312;
+  --color-on-secondary-fixed: #2c1600;
+  --color-surface-bright: #faf8f5;
+  --color-surface: #faf8f5;
+  --color-tertiary: #94e134;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-headline-md: "Space Grotesk", sans-serif;
+  --font-headline-xl: "Space Grotesk", sans-serif;
+  --font-body-lg: "Inter", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-label-sm: "Inter", sans-serif;
+  --font-label-md: "Space Grotesk", sans-serif;
+  --font-headline-lg: "Space Grotesk", sans-serif;
+  --font-headline-xl-mobile: "Space Grotesk", sans-serif;
+
+  --spacing-unit: 8px;
+  --spacing-margin-desktop: 40px;
+  --spacing-gutter: 24px;
+  --spacing-margin-mobile: 16px;
+  --spacing-section-gap: 80px;
+  --spacing-container-max: 1200px;
+}
+
+@layer utilities {
+  .hero-gradient {
+    background: linear-gradient(to bottom, rgba(20, 19, 18, 0.45), rgba(20, 19, 18, 0.25), rgba(20, 19, 18, 0.75));
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

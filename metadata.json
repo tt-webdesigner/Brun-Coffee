@@ -1,0 +1,6 @@
+{
+  "name": "Brun Coffee",
+  "description": "Nitelikli kahve kültürünü modern bir estetikle harmanlayan yaşam alanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
